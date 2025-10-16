@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    
+
+
+
+</head>
+<body>
+    <div class="scoreboard">
+        <!-- HOME -->
+        <div class="column home">
+          <h2>HOME</h2>
+          <div id="home-score" class="score">0</div>
+          <div class="buttons">
+            <button class="btn" data-team="home" data-points="1">+1</button>
+            <button class="btn" data-team="home" data-points="2">+2</button>
+            <button class="btn" data-team="home" data-points="3">+3</button>
+          </div>
+        </div>
+      
+        <!-- TIMER -->
+        <div class="column timer">
+            <button id="start-game" class="btn small">START GAME</button>
+          <div id="timer" class="timer-display">00:00</div>
+            <button id="end-game" class="btn small danger">END GAME</button>          
+            <button id="reset-timer" class="btn small">RESET TIMER</button>
+            <button id="reset-game" class="btn small">RESET SCORE</button>
+         </div>
+        
+      
+        <!-- Guest -->
+        <div class="column guest">
+          <h2>GUEST</h2>
+          <div id="guest-score" class="score">0</div>
+          <div class="buttons">
+            <button class="btn" data-team="guest" data-points="1">+1</button>
+            <button class="btn" data-team="guest" data-points="2">+2</button>
+            <button class="btn" data-team="guest" data-points="3">+3</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- 🔗 Lien vers ton JavaScript -->
+  <script src="index.js" defer></script>
+</body>
+</html>
